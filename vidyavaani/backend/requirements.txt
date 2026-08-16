@@ -1,0 +1,30 @@
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ASR
+faster-whisper>=1.2.1
+ctranslate2>=4.6.1,<5
+
+# AI4Bharat / translation
+transformers>=4.40.0
+torch
+torchaudio
+sentencepiece>=0.2.1
+sacremoses==0.1.1
+
+# Audio
+pydub==0.25.1
+ffmpeg-python==0.2.0
+soundfile==0.12.1
+numpy
+audioop-lts; python_version >= "3.13"
+yt-dlp==2026.3.17
+
+# TTS test data
+gtts==2.5.1
+
+# Utilities
+python-dotenv==1.0.1
+indic-transliteration==2.3.57

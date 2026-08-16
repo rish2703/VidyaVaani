@@ -1,0 +1,61 @@
+# Local tooling / assistant metadata
+.agents/
+.codex/
+.tmp/
+Ctmp_frames/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets and local environment files
+.env
+*.env
+!*.env.example
+vidyavaani/backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+vidyavaani/backend/.venv/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+vidyavaani/frontend/node_modules/
+vidyavaani/frontend/dist/
+
+# Generated audio/video/media files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# Generated project runtime data
+vidyavaani/data/*
+!vidyavaani/data/README.md
+!vidyavaani/data/srt/
+!vidyavaani/data/srt/**
+!vidyavaani/data/ground_truth/
+!vidyavaani/data/ground_truth/**
+
+# Local video storage. Keep only documentation/placeholders in Git.
+vidyavaani/videos/*
+!vidyavaani/videos/README.md
